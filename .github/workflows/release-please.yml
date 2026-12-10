@@ -18,7 +18,7 @@ jobs:
       # Opens/updates a release PR from conventional commits; merging it creates
       # the release, which then fans out to the artifact build below.
       - id: rp
-        uses: googleapis/release-please-action@v5.0.0
+        uses: googleapis/release-please-action@v5.0.2
         with:
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json
